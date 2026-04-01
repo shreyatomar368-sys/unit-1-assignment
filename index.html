@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TODO App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>TODO App</h1>
+
+  <label>Task Name</label><br>
+  <input type="text" id="taskInput" placeholder="Enter Task Name"><br><br>
+
+  <label>Priority</label><br>
+  <select id="priority">
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+  </select>
+
+  <button onclick="addTask()">Submit</button>
+
+  <h3>Task List</h3>
+  <ul id="taskList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
